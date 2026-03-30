@@ -1,0 +1,4 @@
+models/
+*.gguf
+build/
+.DS_Store
